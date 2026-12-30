@@ -73,6 +73,8 @@ Two **MCP4822** dual-channel 12-bit DACs provide four CV channels through SPI fr
 
 The firmware separates hardware drivers, MIDI parsing/routing, musical modes, pitch/calibration and UI feedback. The six default modes are defined in [mode_config.c](firmware/src/config/mode_config.c).
 
+**ECAD Forge** · [v1.0 mainboard schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FCopycatMusic%2FComposerMIDICV%2Fblob%2Fmain%2Fhardware%2FComposerMIDICV%2FComposerMIDICV.kicad_sch&view=schematic) · [v1.0 mainboard PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FCopycatMusic%2FComposerMIDICV%2Fblob%2Fmain%2Fhardware%2FComposerMIDICV%2FComposerMIDICV.kicad_pcb&view=pcb)
+
 ## Build and flash
 
 Install **CMake 3.22+**, **Ninja**, **Python 3** and an **Arm GNU embedded toolchain** with newlib and `nosys.specs`. The local build uses Arm GNU **14.2.Rel1**. Put `arm-none-eabi-gcc` and the accompanying tools on `PATH`.
